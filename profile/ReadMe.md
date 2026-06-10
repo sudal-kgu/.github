@@ -171,7 +171,7 @@
 | GitHub | 역할 |
 |--------|------|
 | [@sonyk9919](https://github.com/sonyk9919) | 팀장 · 프론트엔드 (전체 게임 화면) · 백엔드 (퀴즈, 인증/인가) |
-| [@abookhui](https://github.com/abookhui) | 백엔드 (건물, 슬롯) |
+| [@abookhui](https://github.com/abookhui) | 백엔드 (분리배출 MVP, 건물, 슬롯) |
 | [@hyunj24](https://github.com/hyunj24) | 백엔드 (재화, 경험치) · AI 분석 서버 (YOLO 학습) |
 | [@youmjieun](https://github.com/youmjieun) | 프론트엔드 (분리배출 MVP, 퀴즈) |
 | [@suminyeom](https://github.com/suminyeom) | 프론트엔드 (분리배출 MVP, 퀴즈) |
